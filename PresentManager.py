@@ -1,7 +1,4 @@
 """
-Name: Muhammad Shahmeer Khan
-Title: Gift Hunter
-Date Due: 19 Dec, 2025
 Description: Gift Hunter is a program that lets users create, manage, search through lists 
 which has information such as names, present and store names, making it easy to plan and track presents 
 for different people and stores.
